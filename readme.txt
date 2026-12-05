@@ -1,8 +1,8 @@
 === HDWebmobile Wishlist ===
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
-Tags: woocommerce, wishlist, favorites, save for later, save products
-Requires at least: 6.9
+Tags: wishlist, favorites, save for later, save products, wish list
+Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.1
@@ -10,7 +10,7 @@ Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A WooCommerce wishlist that actually works with block-based Shop pages, guest browsing, and the Mini-Cart block.
+A wishlist that works with block-based Shop pages, guest browsing and the Mini-Cart block, with a real wishlist button block and quick add to cart.
 
 == Description ==
 
@@ -28,7 +28,7 @@ Recent WooCommerce versions ship an experimental, opt-in "Wishlists" feature (Wo
 * A header "Wishlist Count" block — a heart icon with a live item-count badge, just like WooCommerce's own Mini-Cart. Insert it into your header template next to the Mini-Cart, and choose icon-only or icon + "Wishlist" text under WooCommerce > Wishlist
 * Configurable button text and guest cookie duration under WooCommerce > Wishlist
 
-= Limitations (please read before installing) =
+= Scope & Limitations =
 * One wishlist per visitor — no named/multiple wishlists and no "share my wishlist" link in this version
 * For variable products, the wishlist stores the parent product only; "Add to Cart" for a variable product links to the product page to choose options rather than guessing a variation
 * Guest wishlists are stored in a browser cookie — if a visitor blocks or clears cookies, their guest wishlist won't persist between visits (logging in avoids this entirely)
@@ -38,13 +38,27 @@ Recent WooCommerce versions ship an experimental, opt-in "Wishlists" feature (Wo
 If it helps your site, please consider [leaving an honest review on WordPress.org](https://wordpress.org/support/plugin/hdwebmobile-wishlist/reviews/#new-post) -- it helps other WordPress users find it. Found a problem or have an idea? Please [open a support topic](https://wordpress.org/support/plugin/hdwebmobile-wishlist/) first so it can be fixed.
 
 = Need help with your store? =
-This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum. To find out quickly when an update breaks your checkout, there is also [Store Guardian](https://hdwebmobile.com/plugins/hdwebmobile-store-guardian/), a paid plugin that places a test order every hour.
+This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum.
 
 == Installation ==
 
 1. Upload the plugin files to the `/wp-content/plugins/hdwebmobile-wishlist` directory, or install the plugin through the WordPress plugins screen directly.
 2. Activate the plugin through the 'Plugins' screen in WordPress. WooCommerce must already be installed and active.
 3. A "Wishlist" page is created automatically on activation. Configure button text and guest cookie duration under WooCommerce > Wishlist.
+
+== Frequently Asked Questions ==
+
+= Does it work with High-Performance Order Storage (HPOS)? =
+Yes. The plugin declares HPOS compatibility and uses the WooCommerce order API, so it works with both HPOS and the older posts-based order storage.
+
+= Does it work with the block-based Cart and Checkout? =
+Yes. It ships a real block for block-based Shop pages and works with the Mini-Cart block, as well as with classic themes.
+
+= Will it work with my theme? =
+Block themes: insert the plugin's block. Classic themes: the button is added through WooCommerce's standard hooks.
+
+= Does it send data to external services? =
+No. It makes no remote requests and includes no tracking. Everything stays on your site.
 
 == How to Use ==
 
